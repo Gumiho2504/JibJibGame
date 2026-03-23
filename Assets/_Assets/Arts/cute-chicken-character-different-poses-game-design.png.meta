@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 32acdcec4fb964f43bdf11f123d6cf40
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2438458094114791563
+    second: cute-chicken-character-different-poses-game-design_0
+  - first:
+      213: -6668186237725982985
+    second: cute-chicken-character-different-poses-game-design_1
+  - first:
+      213: 3333189238564393152
+    second: cute-chicken-character-different-poses-game-design_2
+  - first:
+      213: -5961487944013087146
+    second: cute-chicken-character-different-poses-game-design_3
+  - first:
+      213: -1603269697955505698
+    second: cute-chicken-character-different-poses-game-design_4
+  - first:
+      213: -3079712412568446684
+    second: cute-chicken-character-different-poses-game-design_5
+  - first:
+      213: -3860886793463738424
+    second: cute-chicken-character-different-poses-game-design_6
+  - first:
+      213: 6804020043346236738
+    second: cute-chicken-character-different-poses-game-design_7
+  - first:
+      213: -6910918909187133756
+    second: cute-chicken-character-different-poses-game-design_8
+  - first:
+      213: 1004539474818396456
+    second: cute-chicken-character-different-poses-game-design_9
+  - first:
+      213: -2738585938633405924
+    second: cute-chicken-character-different-poses-game-design_10
+  - first:
+      213: -7317437451908686000
+    second: cute-chicken-character-different-poses-game-design_11
+  - first:
+      213: 86779964037654061
+    second: cute-chicken-character-different-poses-game-design_12
+  - first:
+      213: -253254691755416711
+    second: cute-chicken-character-different-poses-game-design_13
+  - first:
+      213: 5010972245491391604
+    second: cute-chicken-character-different-poses-game-design_14
+  - first:
+      213: -4652078341139457011
+    second: cute-chicken-character-different-poses-game-design_15
+  - first:
+      213: 6750399120934393718
+    second: cute-chicken-character-different-poses-game-design_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_0
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 329
+        width: 307
+        height: 754
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f9c9c684bd82ed0800000000000000
+      internalID: -2438458094114791563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_1
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 705
+        width: 306
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7feb13442f7d573a0800000000000000
+      internalID: -6668186237725982985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_2
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 745
+        width: 282
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c019c5d3fdd14e20800000000000000
+      internalID: 3333189238564393152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_3
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 746
+        width: 423
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e735cdc4a844da0800000000000000
+      internalID: -5961487944013087146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_4
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 967
+        width: 139
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9d63644ba00c9e0800000000000000
+      internalID: -1603269697955505698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_5
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 329
+        width: 307
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4291f76b0e9a245d0800000000000000
+      internalID: -3079712412568446684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_6
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 385
+        width: 302
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfc89dcaef5b6ac0800000000000000
+      internalID: -3860886793463738424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_7
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 398
+        width: 422
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2455a402e2cbc6e50800000000000000
+      internalID: 6804020043346236738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_8
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 611
+        width: 144
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ceee522edb7710a0800000000000000
+      internalID: -6910918909187133756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_9
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 38
+        width: 344
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821786f7457d0fd00800000000000000
+      internalID: 1004539474818396456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_10
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 263
+        width: 82
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a40e439969ef9d0800000000000000
+      internalID: -2738585938633405924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_11
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 54
+        width: 269
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fd7dc286d337a90800000000000000
+      internalID: -7317437451908686000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_12
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 45
+        width: 188
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26e512eaed443100800000000000000
+      internalID: 86779964037654061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_13
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 54
+        width: 213
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973a73c13324c7cf0800000000000000
+      internalID: -253254691755416711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_14
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 74
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c1bdf35bc8a8540800000000000000
+      internalID: 5010972245491391604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_15
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 35
+        width: 204
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c1811856f707fb0800000000000000
+      internalID: -4652078341139457011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cute-chicken-character-different-poses-game-design_16
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 27
+        width: 147
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677576f3c3c3ead50800000000000000
+      internalID: 6750399120934393718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cute-chicken-character-different-poses-game-design_0: -2438458094114791563
+      cute-chicken-character-different-poses-game-design_1: -6668186237725982985
+      cute-chicken-character-different-poses-game-design_10: -2738585938633405924
+      cute-chicken-character-different-poses-game-design_11: -7317437451908686000
+      cute-chicken-character-different-poses-game-design_12: 86779964037654061
+      cute-chicken-character-different-poses-game-design_13: -253254691755416711
+      cute-chicken-character-different-poses-game-design_14: 5010972245491391604
+      cute-chicken-character-different-poses-game-design_15: -4652078341139457011
+      cute-chicken-character-different-poses-game-design_16: 6750399120934393718
+      cute-chicken-character-different-poses-game-design_2: 3333189238564393152
+      cute-chicken-character-different-poses-game-design_3: -5961487944013087146
+      cute-chicken-character-different-poses-game-design_4: -1603269697955505698
+      cute-chicken-character-different-poses-game-design_5: -3079712412568446684
+      cute-chicken-character-different-poses-game-design_6: -3860886793463738424
+      cute-chicken-character-different-poses-game-design_7: 6804020043346236738
+      cute-chicken-character-different-poses-game-design_8: -6910918909187133756
+      cute-chicken-character-different-poses-game-design_9: 1004539474818396456
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
